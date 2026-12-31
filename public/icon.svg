@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0A0A0B"/>
+  <!-- Outer machined lens barrel ring -->
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#2D2D36" stroke-width="14"/>
+  <!-- Inner optical glass ring -->
+  <circle cx="256" cy="256" r="134" fill="#121216" stroke="#F5F5F7" stroke-width="6" stroke-opacity="0.22"/>
+  <!-- Precision iris aperture arcs -->
+  <g fill="none" stroke="#F5F5F7" stroke-width="11" stroke-linecap="round" opacity="0.88">
+    <path d="M 256 122 Q 312 178 292 232"/>
+    <path d="M 372 189 Q 352 266 294 276"/>
+    <path d="M 372 323 Q 296 346 256 300"/>
+    <path d="M 256 390 Q 200 334 220 280"/>
+    <path d="M 140 323 Q 160 246 218 236"/>
+    <path d="M 140 189 Q 216 166 256 212"/>
+  </g>
+  <!-- Golden solar flare arc catching the top-right rim -->
+  <path d="M 184 138 A 140 140 0 0 1 368 182" fill="none" stroke="#F5B700" stroke-width="18" stroke-linecap="round"/>
+  <!-- Luminous lens core -->
+  <circle cx="256" cy="256" r="46" fill="#0A0A0B" stroke="#F5B700" stroke-width="12"/>
+  <circle cx="272" cy="240" r="14" fill="#F5B700"/>
+  <!-- Subtle optical specular glint -->
+  <circle cx="238" cy="272" r="6" fill="#F5F5F7" opacity="0.8"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "LumaLens Version 1",
+  "description": "Season and lighting camera movement guide, live viewfinder pacer, solar clock, scene analysis, and offline on-device library for iPhone creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
